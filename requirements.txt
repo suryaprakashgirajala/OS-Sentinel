@@ -1,0 +1,9 @@
+psutil
+PySide6
+pyqtgraph
+watchdog
+scikit-learn
+matplotlib
+WMI
+pywin32
+reportlab
